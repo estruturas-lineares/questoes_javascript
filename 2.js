@@ -1,7 +1,9 @@
 function CalculateIMC(height, weight) {
-  const IMC = weight / (height * height);
+  const heightInMeters = height > 3 ? height / 100 : height;
 
-  console.log(`Seu IMC é: ${IMC}`);
+  const imc = weight / (heightInMeters * heightInMeters);
+
+  console.log(`Seu IMC é: ${imc.toFixed(2)}`);
 }
 
 CalculateIMC(162, 80);
